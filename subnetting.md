@@ -113,3 +113,5 @@ Host maximal = 192.168.15.6
 Host aktifnya adalah 8-2=6
 Subnetmask adalah 128+64+32+16+8=248, jadi = 255.255.255.248
 
+okee sekian yang dapat saya sampaikan kali ini, jika ada kekurangan mohon dimaafkan. Terimakasih dan sampai jumpa:)
+
