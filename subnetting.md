@@ -1,8 +1,5 @@
 Welcome to the tkj wiki!
 
-Nama : Nur Aliyanti Rembulan
-kelas : XI TKJ A
-
 Pengetahuan tentang Subnetting
 
 IP Address merupakan singkatan dari Internet Protokol (Protokol Internet), sedangkan address adalah alamat. Jika digabungkan kita akan mendapatkan alamat Protokol Internet.
