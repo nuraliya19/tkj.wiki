@@ -64,6 +64,6 @@ Apa itu Github? Github adalah layanan host web bersama untuk proyek pengembangan
 
 ![https://1.bp.blogspot.com/-9BAGkhcI-2w/X9Rj1Yv6zcI/AAAAAAAAAvs/AZUkxJsM4eM5mWd_EZgxqnzOK_nWCq-TQCLcBGAsYHQ/s1267/Screenshot_37.png](https://1.bp.blogspot.com/-9BAGkhcI-2w/X9Rj1Yv6zcI/AAAAAAAAAvs/AZUkxJsM4eM5mWd_EZgxqnzOK_nWCq-TQCLcBGAsYHQ/s1267/Screenshot_37.png)
 
-okee sekian yang dapat saya sampaikan kali ini, jika ada kekurangan mohon dimaafkan. Terimakasih sampai jumpa di blog berikutnya :)
+okee sekian yang dapat saya sampaikan kali ini, jika ada kekurangan mohon dimaafkan. Terimakasih dan sampai jumpa :)
 
 
