@@ -49,3 +49,4 @@ Kita ubah IP Address, gateway dan dns-name servers sesuai PC/Laptop
 12. Untuk Pengujian Network yang digunakan yaitu "Internal Network", lalu cek pengujian dengan cara setting network dan bisa dilihat hasilnya IP DHCP telah diterima client
 ![](https://1.bp.blogspot.com/-YPohLFUTYLA/X-_zrzYQdoI/AAAAAAAAAx8/BBi9Gp7fWu0dvnmMt00HZWsx0MbVX1SNwCLcBGAsYHQ/s456/WhatsApp%2BImage%2B2021-01-02%2Bat%2B11.11.37%2B%25281%2529.jpeg)
 
+okee sekian yang dapat saya sampaikan kali ini, jika ada kekurangan mohon dimaafkan. Terimakasih dan sampai jumpa :)
