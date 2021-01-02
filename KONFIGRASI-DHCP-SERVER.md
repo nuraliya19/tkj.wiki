@@ -37,6 +37,7 @@ Disini saya menggunakan IP class c dengan prefix /24, berikut contohnya seperti 
 
 9. Perintah : nano /etc/default/isc-dhcp-server untuk memasukkan nama interface yang dijadikan sebagai dhcp server
 Cari > "interfacesv4" ubah menjadi "enp0s3" Hilangkan tanda “#” pada awal baris tersebut . Dan tambahkan tanda "#" pada "interfacesv6"
+
 ![](https://1.bp.blogspot.com/-0Bhze6ljcrU/X-_yG9tBTII/AAAAAAAAAxk/wIsNMDWyXOQtSfR0cPHINVZvRIubjA62gCLcBGAsYHQ/s647/Screenshot_9.png)
 
 10. Perintah : nano /etc/network/interfaces
@@ -47,6 +48,7 @@ Kita ubah IP Address, gateway dan dns-name servers sesuai PC/Laptop
 ![](https://1.bp.blogspot.com/-FAOILsInNzs/X-_yFaOkWoI/AAAAAAAAAxM/PZXr4WRSGHwfkHbGa2QMVV93Ng5IkiXewCLcBGAsYHQ/s566/Screenshot_11.png)
 
 12. Untuk Pengujian Network yang digunakan yaitu "Internal Network", lalu cek pengujian dengan cara setting network dan bisa dilihat hasilnya IP DHCP telah diterima client
+
 ![](https://1.bp.blogspot.com/-YPohLFUTYLA/X-_zrzYQdoI/AAAAAAAAAx8/BBi9Gp7fWu0dvnmMt00HZWsx0MbVX1SNwCLcBGAsYHQ/s456/WhatsApp%2BImage%2B2021-01-02%2Bat%2B11.11.37%2B%25281%2529.jpeg)
 
 okee sekian yang dapat saya sampaikan kali ini, jika ada kekurangan mohon dimaafkan. Terimakasih dan sampai jumpa :)
