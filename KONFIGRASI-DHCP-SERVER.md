@@ -1,8 +1,10 @@
+Haloo!! Kali ini saya akan memberi tutorial menginstall DHCP Server pada sistem operasi debian 9.5
 
+apa itu DHCP Server? Dynamic Host Configuration Protocol (DHCP) merupakan service yang memungkinkan perangkat mendistribusikan/assign IP Address secara otomatis pada host dalam sebuah jaringan. Cara kerjanya, DHCP Server akan memberikan response terhadap request yang dikirimkan oleh DHCP Client.
 
+Fungsi DHCP (Dynamic Host Configuration Protocol) adalah untuk mendistribusikan IP address secara otomatis kepada setiap komputer client yang ingin terhubung dengan jaringan komputer dan memberikan kemudahan bagi seorang network administrator dalam mengelola jaringan komputer.
 
-
-
+Langkah-langkah :
 
 1. Setting network menjadi "Bridged dan internal"
 ![](https://1.bp.blogspot.com/-cm18gAyOJBc/X-_xf7X7zZI/AAAAAAAAAwo/hz1SxqK1nYs_FInYyIY61bZ35ehqf9exwCLcBGAsYHQ/s707/Screenshot_1.png)
@@ -46,3 +48,4 @@ Kita ubah IP Address, gateway dan dns-name servers sesuai PC/Laptop
 
 12. Untuk Pengujian Network yang digunakan yaitu "Internal Network", lalu cek pengujian dengan cara setting network dan bisa dilihat hasilnya IP DHCP telah diterima client
 ![](https://1.bp.blogspot.com/-YPohLFUTYLA/X-_zrzYQdoI/AAAAAAAAAx8/BBi9Gp7fWu0dvnmMt00HZWsx0MbVX1SNwCLcBGAsYHQ/s456/WhatsApp%2BImage%2B2021-01-02%2Bat%2B11.11.37%2B%25281%2529.jpeg)
+
