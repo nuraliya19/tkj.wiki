@@ -6,7 +6,7 @@
 
 ![https://1.bp.blogspot.com/-hGro5syQadg/X_RRhtU9ZfI/AAAAAAAABYY/ySzBcEvUMXoNue8oWM3EyZuBWK1F88GqgCLcBGAsYHQ/s802/Screenshot_2.png](https://1.bp.blogspot.com/-hGro5syQadg/X_RRhtU9ZfI/AAAAAAAABYY/ySzBcEvUMXoNue8oWM3EyZuBWK1F88GqgCLcBGAsYHQ/s802/Screenshot_2.png)
 
-2. Pastikan apakah jaringan telah tersambung mengunakan perintah** ping google.com**
+2. Pastikan apakah jaringan telah tersambung mengunakan perintah **ping google.com**
 
 ![https://1.bp.blogspot.com/-t9tq03dH5tE/X_RRh6bB5iI/AAAAAAAABYc/ork2gLHZq2496nsauckeJJu41OeYk2ligCLcBGAsYHQ/s529/Screenshot_3.png](https://1.bp.blogspot.com/-t9tq03dH5tE/X_RRh6bB5iI/AAAAAAAABYc/ork2gLHZq2496nsauckeJJu41OeYk2ligCLcBGAsYHQ/s529/Screenshot_3.png)
 
