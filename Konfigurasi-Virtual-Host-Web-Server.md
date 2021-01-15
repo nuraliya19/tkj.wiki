@@ -12,6 +12,7 @@ Berikut adalah langkah-langkah konfigurasi virtual host pada debian :
 
                       Dan masukkan perintah ip a untuk melihat settingan IP Address pada server
 
+![https://1.bp.blogspot.com/-fbbpAyU2ln8/YAE7OiJVIAI/AAAAAAAABok/cV_xjsq-pi0DRjYAey73UUHfiwqFvz0zACLcBGAsYHQ/s804/Screenshot_2.png](https://1.bp.blogspot.com/-fbbpAyU2ln8/YAE7OiJVIAI/AAAAAAAABok/cV_xjsq-pi0DRjYAey73UUHfiwqFvz0zACLcBGAsYHQ/s804/Screenshot_2.png)
 
 3. Masukan perintah cd /var/wwwuntuk masuk ke direktori /var/www dan perintah ls -lah untuk melihat file pada direktori
 
@@ -99,13 +100,16 @@ Berikut adalah langkah-langkah konfigurasi virtual host pada debian :
 
 23. Kemudian bukalah browser dan masukkan ip, lalu masuk ke file yang sudah dibuat
 
+![https://1.bp.blogspot.com/-F87EdUNBMDA/YAE6Ob1O7_I/AAAAAAAABn4/oqgoNhQADYsS1Lc6-Vm7CR1IJ5r4Lc4aQCLcBGAsYHQ/s459/Screenshot_61.png](https://1.bp.blogspot.com/-F87EdUNBMDA/YAE6Ob1O7_I/AAAAAAAABn4/oqgoNhQADYsS1Lc6-Vm7CR1IJ5r4Lc4aQCLcBGAsYHQ/s459/Screenshot_61.png)
 
+                                                    Seperti ini tampilannya 
 
-Seperti ini tampilannya 
-
+![https://1.bp.blogspot.com/-nd2hQcgauXU/YAE6OrwUFtI/AAAAAAAABn8/mI5doVbyb7kcB4OVjachm36fQmO8I-LlwCLcBGAsYHQ/s389/Screenshot_62.png](https://1.bp.blogspot.com/-nd2hQcgauXU/YAE6OrwUFtI/AAAAAAAABn8/mI5doVbyb7kcB4OVjachm36fQmO8I-LlwCLcBGAsYHQ/s389/Screenshot_62.png)
 
 24. Tambahkan tab pada browser dan masukkan kembali ipnya, tambahkan host 8001, lalu masuk ke file yang sudah dibuat
 
+![https://1.bp.blogspot.com/-8k5f-qcPyQk/YAE6PTUoiDI/AAAAAAAABoI/wXgURJHM3FgolnWnnIYUtIR5l838OSsbQCLcBGAsYHQ/s458/Screenshot_66.png](https://1.bp.blogspot.com/-8k5f-qcPyQk/YAE6PTUoiDI/AAAAAAAABoI/wXgURJHM3FgolnWnnIYUtIR5l838OSsbQCLcBGAsYHQ/s458/Screenshot_66.png)
 
+                                                  Seperti ini tampilannya
 
-Seperti ini tampilannya
+![https://1.bp.blogspot.com/-5lMgcGJ5pWM/YAE6QKBmXWI/AAAAAAAABoM/w2G98HVTy3YtaNWqSPfczqUDkkCBTaK-wCLcBGAsYHQ/s458/Screenshot_67.png](https://1.bp.blogspot.com/-5lMgcGJ5pWM/YAE6QKBmXWI/AAAAAAAABoM/w2G98HVTy3YtaNWqSPfczqUDkkCBTaK-wCLcBGAsYHQ/s458/Screenshot_67.png)
